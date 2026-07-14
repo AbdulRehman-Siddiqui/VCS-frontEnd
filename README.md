@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/vcs.png" alt="Volunteer Collaboration System Banner" width="100%">
+  <img src="assets/vcs-banner.png" alt="Volunteer Collaboration System Banner" width="100%">
 </p>
 
 <p align="center">
@@ -131,7 +131,7 @@ The application supports both Android and iOS with a consistent and polished use
 
 > Showcase image is located at:
 ```text
-assets/vcs.png
+assets/vcs-banner.png
 ```
 
 ---
