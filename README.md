@@ -13,6 +13,12 @@
 </p>
 
 <p align="center">
+  <a href="https://vcs-front-end.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Try%20Web%20Version-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Web Version" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/React%20Native-0.7x-61DAFB?style=for-the-badge&logo=react" />
   <img src="https://img.shields.io/badge/Expo-Latest-000020?style=for-the-badge&logo=expo" />
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-success?style=for-the-badge" />
@@ -71,7 +77,7 @@ The backend for this project is available here:
 
 ```text
 .
-├── assets/         # App assets including branding images and icons
+├── assets/         # App assets including branding images, icons, and APK releases
 ├── components/     # Reusable UI components (Buttons, InputFields, Cards, etc.)
 ├── screens/        # Screen components categorized by user role (auth, volunteer, organization, admin)
 ├── navigation/     # Navigation stacks and configuration
@@ -108,6 +114,14 @@ Use the development server to run on:
 - 📱 Android Emulator / Device (via scanning QR code in Expo Go)
 - 🍎 iOS Simulator / Device (via scanning QR code in Expo Go)
 - 🌐 Web browser
+
+---
+
+## 📦 Releases
+
+### Android App (APK)
+You can download and install the compiled APK directly from this repository:
+👉 **[Download VCS Release 1.0 APK](assets/realese/VCS%20realese%201.0.apk)**
 
 ---
 
